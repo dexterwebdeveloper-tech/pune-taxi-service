@@ -4,6 +4,7 @@ import "./Services.css";
 
 const WHATSAPP_NUMBER = "919552525757";
 
+
 const services = [
   {
     id: 1,
@@ -44,7 +45,47 @@ const services = [
       "Business & Personal Travel",
     ],
   },
+  {
+    id: 4,
+    title: "Pune to Kolhapur Cab",
+    image: "/images/keyword/37.jpg",
+    category: "OUTSTATION TAXI SERVICE",
+    description:
+      "Travel comfortably from Pune to Kolhapur with Pune Taxi Services. Whether you are planning a family visit, business trip or pilgrimage to Mahalaxmi Temple, our cab service offers convenient pickup, comfortable vehicles and flexible one-way and round-trip travel options.",
+    features: [
+      "Mahalaxmi Temple Visit",
+      "One Way & Round Trip Cabs",
+      "Family & Business Travel",
+    ],
+  },
+  {
+    id: 5,
+    title: "Pune to Alibaug Cab Service",
+    image: "/images/keyword/51.jpg",
+    category: "BEACH DESTINATION TRAVEL",
+    description:
+      "Plan a refreshing beach getaway with Pune to Alibaug cab service from Pune Taxi Services. Enjoy a comfortable road journey for family holidays, weekend trips and group outings. Choose convenient pickup arrangements, suitable vehicles and flexible travel options for your coastal vacation.",
+    features: [
+      "Alibaug Beach & Sightseeing",
+      "Weekend & Family Getaways",
+      "Convenient Pickup & Drop",
+    ],
+  },
+  {
+    id: 6,
+    title: "Pune to Trimbakeshwar Cab Service",
+    image: "/images/keyword/85.jpg",
+    category: "PILGRIMAGE TAXI SERVICE",
+    description:
+      "Make your spiritual journey convenient with Pune to Trimbakeshwar cab service from Pune Taxi Services. Travel comfortably to the famous Trimbakeshwar Jyotirlinga Temple with convenient pickup arrangements, experienced drivers and suitable cab options for family pilgrimages and round-trip journeys.",
+    features: [
+      "Trimbakeshwar Jyotirlinga Darshan",
+      "One Way & Round Trip Options",
+      "Comfortable Family Travel",
+    ],
+  },
 ];
+
 
 const Services = () => {
   const getBookingLink = (title) => {
