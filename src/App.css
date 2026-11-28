@@ -1,38 +1,3296 @@
-.App {
-  text-align: center;
+.logoo {
+    display: block;
+    height: auto;
+    width: 150px;
+    margin: 0px auto;
 }
 
-.App-logo {
-  height: 40vmin;
+
+.bgg-darkk{
+    background-color: #E66426;
+}
+
+a{
+    text-decoration: none !important;
+}
+li{
+  list-style: none !important;
+}
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE TAXI SERVICE - PREMIUM BLOG SECTION
+   ORANGE + GREEN DESIGN
+========================================== */
+
+.pune-blog {
+  position: relative;
+  padding: 10px 0;
+  background: linear-gradient(180deg, #f5faf5 0%, #ffffff 100%);
+  overflow: hidden;
+}
+
+/* Section Heading */
+
+.pune-blog .section-title__tagline {
+  color: #188344;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.pune-blog-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #f47721;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.pune-blog .section-title__title {
+  color: #173d2b;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.pune-blog-subtitle {
+  max-width: 650px;
+  margin: 18px auto 40px;
+  color: #6b7c70;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Blog Card */
+
+.pune-blog-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e6eee7;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(24, 65, 42, 0.07);
+  transition: all 0.4s ease;
+}
+
+.pune-blog-card:hover {
+  transform: translateY(-12px);
+  border-color: #188344;
+  box-shadow: 0 20px 45px rgba(24, 131, 68, 0.15);
+}
+
+/* Image */
+
+.pune-blog-image {
+  height: 245px;
+  position: relative;
+  overflow: hidden;
+  background: #edf4ed;
+}
+
+.pune-blog-image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.pune-blog-card:hover .pune-blog-image > img {
+  transform: scale(1.1);
+}
+
+.pune-blog-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.05) 20%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
   pointer-events: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Category Badge */
+
+.pune-blog-category {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 9px 16px;
+  background: #188344;
+  color: #ffffff;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Date Badge */
+
+.pune-blog-date {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  width: 58px;
+  height: 65px;
+  background: #f47721;
+  border-radius: 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  color: #ffffff;
+  box-shadow: 0 5px 15px rgba(244, 119, 33, 0.3);
 }
 
-.App-link {
-  color: #61dafb;
+.pune-blog-date strong {
+  font-size: 23px;
+  line-height: 1.1;
+  color: #ffffff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.pune-blog-date span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Content */
+
+.pune-blog-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+/* Author */
+
+.pune-blog-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #edf1ed;
+  margin-bottom: 18px;
+}
+
+.pune-blog-author-img {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #f47721;
+}
+
+.pune-blog-author-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pune-blog-author h5 {
+  color: #188344;
+  font-size: 13px;
+  font-weight: 800;
+  margin: 0 0 4px;
+}
+
+.pune-blog-author span {
+  color: #89968c;
+  font-size: 11px;
+}
+
+.pune-blog-author-icon {
+  margin-left: auto;
+  color: #188344;
+  font-size: 19px;
+}
+
+/* Blog Title */
+
+.pune-blog-title {
+  color: #173d2b;
+  font-size: 21px;
+  line-height: 1.45;
+  font-weight: 800;
+  min-height: 61px;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color 0.3s ease;
+}
+
+.pune-blog-card:hover .pune-blog-title {
+  color: #188344;
+}
+
+/* Decorative Line */
+
+.pune-blog-line {
+  width: 55px;
+  height: 3px;
+  background: #e8eee9;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.pune-blog-line span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: #f47721;
+  border-radius: 5px;
+  transition: width 0.4s ease;
+}
+
+.pune-blog-card:hover .pune-blog-line span {
+  width: 55px;
+}
+
+/* Description */
+
+.pune-blog-description {
+  color: #6b7c70;
+  font-size: 13px;
+  line-height: 1.85;
+  min-height: 120px;
+  margin-bottom: 22px;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Footer */
+
+.pune-blog-footer {
+  margin-top: auto;
+  padding-top: 17px;
+  border-top: 1px solid #edf1ed;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pune-blog-readmore {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f47721;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.pune-blog-readmore span {
+  transition: transform 0.3s ease;
+}
+
+.pune-blog-readmore:hover {
+  color: #188344;
+}
+
+.pune-blog-readmore:hover span {
+  transform: translateX(6px);
+}
+
+.pune-blog-footer-icon {
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf5ed;
+  color: #188344;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.pune-blog-card:hover .pune-blog-footer-icon {
+  background: #f47721;
+  color: #ffffff;
+}
+
+/* Bottom CTA */
+
+.pune-blog-bottom {
+  margin-top: 45px;
+  padding: 38px 25px;
+  background: linear-gradient(120deg, #188344, #105d32);
+  border-radius: 15px;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.pune-blog-bottom::before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 30px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  right: -50px;
+  top: -70px;
+}
+
+.pune-blog-bottom-icon {
+  color: #ff9a4b;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.pune-blog-bottom h3 {
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.pune-blog-bottom p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.pune-blog-book-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 28px;
+  background: #f47721;
+  color: #ffffff !important;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.pune-blog-book-btn:hover {
+  background: #ffffff;
+  color: #188344 !important;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .pune-blog {
+    padding: 75px 0;
   }
-  to {
-    transform: rotate(360deg);
+
+  .pune-blog-image {
+    height: 220px;
+  }
+}
+
+@media (max-width: 767px) {
+  .pune-blog {
+    padding: 60px 0;
+  }
+
+  .pune-blog-content {
+    padding: 20px;
+  }
+
+  .pune-blog-title {
+    min-height: auto;
+  }
+
+  .pune-blog-description {
+    min-height: auto;
+  }
+
+  .pune-blog-bottom {
+    padding: 30px 18px;
+  }
+
+  .pune-blog-bottom h3 {
+    font-size: 22px;
+  }
+}
+
+
+
+
+
+
+
+
+
+.services-two {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.services-two .container {
+  position: relative;
+  z-index: 2;
+}
+
+.services-two .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.services-two__single {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   PUNE TAXI SERVICES - CONTACT INFO
+===================================== */
+
+.contact-info {
+  padding: 35px 0;
+  background: #f8faf9;
+}
+
+.contact-info .row {
+  row-gap: 20px;
+}
+
+.contact-info .row > div {
+  display: flex;
+}
+
+.contact-info__single {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 25px 15px;
+  background: #ffffff;
+  border: 1px solid #e2e9e4;
+  border-bottom: 3px solid #f36b21;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(8, 76, 53, 0.06);
+  transition: all 0.3s ease;
+}
+
+.contact-info__single:hover {
+  border-bottom-color: #084c35;
+  box-shadow: 0 8px 25px rgba(8, 76, 53, 0.12);
+}
+
+.contact-info__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  background: #edf7f1;
+  color: #084c35;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.contact-info__icon span {
+  font-size: 28px;
+  color: #084c35;
+  transition: color 0.3s ease;
+}
+
+.contact-info__single:hover .contact-info__icon {
+  background: #084c35;
+}
+
+.contact-info__single:hover .contact-info__icon span {
+  color: #ffffff;
+}
+
+.contact-info__single p {
+  color: #b9470b;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.contact-info__single h3 {
+  color: #084c35;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-info__single h3 a {
+  color: #084c35;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info__single h3 a:hover {
+  color: #b9470b;
+}
+
+/* GOOGLE MAP */
+
+.contact-map {
+  width: 100%;
+  overflow: hidden;
+  border-top: 4px solid #f36b21;
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 450px;
+  border: 0;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 991px) {
+  .contact-info {
+    padding: 28px 0;
+  }
+
+  .contact-info__single {
+    padding: 22px 15px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+  .contact-info {
+    padding: 20px 0;
+  }
+
+  .contact-info .row {
+    row-gap: 12px;
+  }
+
+  .contact-info__single {
+    padding: 20px 12px;
+  }
+
+  .contact-info__icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 12px;
+  }
+
+  .contact-info__icon span {
+    font-size: 24px;
+  }
+
+  .contact-info__single p {
+    font-size: 15px;
+  }
+
+  .contact-info__single h3 {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .contact-map iframe {
+    height: 350px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   TOP PLACES - PUNE TAXI SERVICES
+===================================== */
+
+.topPlaces {
+  --place-orange: #f36b21;
+  --place-green: #084c35;
+  --place-dark-green: #063725;
+
+  padding: 18px;
+  margin: 20px 0;
+  background: linear-gradient(
+    135deg,
+    #e1f0e6 0%,
+    #fff0df 100%
+  );
+  border: 1px solid #c9dfd0;
+  border-radius: 12px;
+}
+
+/* SECTION TITLE */
+
+.topPlaces .sectionLead {
+  position: relative;
+  background: linear-gradient(
+    110deg,
+    #063725,
+    #126346
+  );
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.5;
+  padding: 13px 16px;
+  margin: 0 0 15px;
+  border-left: 5px solid #f36b21;
+  border-radius: 7px;
+}
+
+/* PLACE CARD */
+
+.topPlaces .placeCard {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: linear-gradient(
+    110deg,
+    #ffdfc5,
+    #fff0dc
+  );
+  border: 1px solid #efc19d;
+  border-left: 4px solid #f36b21;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(8, 76, 53, 0.06);
+  transition: all 0.3s ease;
+}
+
+/* ALTERNATIVE GREEN CARD */
+
+.topPlaces .placeCard:nth-of-type(even) {
+  background: linear-gradient(
+    110deg,
+    #cce7d4,
+    #e5f3d9
+  );
+  border-color: #b4d5bf;
+  border-left: 4px solid #084c35;
+}
+
+.topPlaces .placeCard:last-child {
+  margin-bottom: 0;
+}
+
+/* NUMBER BADGE */
+
+.topPlaces .placeBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(
+    145deg,
+    #f36b21,
+    #d9510c
+  );
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 800;
+  border-radius: 10px 3px 10px 3px;
+  box-shadow: 0 4px 10px rgba(243, 107, 33, 0.22);
+  transition: all 0.3s ease;
+}
+
+.topPlaces .placeCard:nth-of-type(even) .placeBadge {
+  background: linear-gradient(
+    145deg,
+    #126346,
+    #063725
+  );
+  box-shadow: 0 4px 10px rgba(8, 76, 53, 0.2);
+}
+
+/* PLACE CONTENT */
+
+.topPlaces .placeBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.topPlaces .placeTitle {
+  color: #084c35;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 6px;
+  transition: color 0.3s ease;
+}
+
+.topPlaces .placeDesc {
+  color: #354c40;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ARROW */
+
+.topPlaces .placeArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  background: #084c35;
+  color: #ffffff;
+  font-size: 27px;
+  line-height: 1;
+  font-weight: 600;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.topPlaces .placeCard:nth-of-type(even) .placeArrow {
+  background: #d9510c;
+}
+
+/* HOVER EFFECT */
+
+.topPlaces .placeCard:hover {
+  background: linear-gradient(
+    110deg,
+    #ffd0a8,
+    #ffe6cc
+  );
+  border-color: #f36b21;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(243, 107, 33, 0.15);
+}
+
+.topPlaces .placeCard:nth-of-type(even):hover {
+  background: linear-gradient(
+    110deg,
+    #b6dcc4,
+    #d6edca
+  );
+  border-color: #084c35;
+  box-shadow: 0 6px 16px rgba(8, 76, 53, 0.15);
+}
+
+.topPlaces .placeCard:hover .placeBadge {
+  transform: scale(1.06);
+}
+
+.topPlaces .placeCard:hover .placeTitle {
+  color: #b9470b;
+}
+
+.topPlaces .placeCard:hover .placeArrow {
+  transform: translateX(3px);
+  background: #f36b21;
+  color: #063725;
+}
+
+.topPlaces .placeCard:focus-visible {
+  outline: 2px solid #084c35;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+  .topPlaces {
+    padding: 14px;
+  }
+
+  .topPlaces .sectionLead {
+    font-size: 21px;
+  }
+
+  .topPlaces .placeCard {
+    padding: 13px;
+    gap: 12px;
+  }
+
+  .topPlaces .placeTitle {
+    font-size: 17px;
+  }
+
+  .topPlaces .placeDesc {
+    font-size: 13px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 767px) {
+  .topPlaces {
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 8px;
+  }
+
+  .topPlaces .sectionLead {
+    font-size: 18px;
+    padding: 11px 12px;
+    margin-bottom: 10px;
+    border-left-width: 4px;
+  }
+
+  .topPlaces .placeCard {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 9px;
+    margin-bottom: 9px;
+    border-radius: 6px;
+  }
+
+  .topPlaces .placeBadge {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+    border-radius: 7px 3px 7px 3px;
+  }
+
+  .topPlaces .placeTitle {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+
+  .topPlaces .placeDesc {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .topPlaces .placeArrow {
+    width: 24px;
+    height: 24px;
+    font-size: 20px;
+    margin-top: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topPlaces .placeCard,
+  .topPlaces .placeBadge,
+  .topPlaces .placeArrow {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   PUNE TAXI SERVICES - SERVICES SECTION
+===================================== */
+
+.services-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 0;
+}
+
+/* SERVICE CARD */
+
+.services-section .service-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  padding: 18px 20px;
+  background: linear-gradient(
+    110deg,
+    #ffe0c2 0%,
+    #ffcb9f 100%
+  );
+  border: 1px solid #efbb91;
+  border-left: 5px solid #f36b21;
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+  isolation: isolate;
+  transition: all 0.3s ease;
+}
+
+/* ALTERNATIVE GREEN CARD */
+
+.services-section .service-card:nth-child(even) {
+  background: linear-gradient(
+    110deg,
+    #d2ebd9 0%,
+    #b5ddc4 100%
+  );
+  border: 1px solid #a8cfb6;
+  border-left: 5px solid #084c35;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.services-section .service-card::before {
+  content: "";
+  position: absolute;
+  top: -65px;
+  right: -30px;
+  width: 190px;
+  height: 190px;
+  border: 25px solid rgba(243, 107, 33, 0.08);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.services-section .service-card:nth-child(even)::before {
+  border-color: rgba(8, 76, 53, 0.06);
+}
+
+/* REMOVE PREVIOUS DECORATION */
+
+.services-section .service-card::after {
+  display: none;
+}
+
+/* SERVICE CONTENT */
+
+.services-section .service-content {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+}
+
+.services-section .service-content h4 {
+  color: #084c35;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.services-section .service-card:nth-child(even)
+.service-content h4 {
+  color: #063725;
+}
+
+/* TITLE UNDERLINE */
+
+.services-section .service-content .line {
+  display: block;
+  width: 45px;
+  height: 3px;
+  margin: 0 0 10px;
+  background: #d9510c;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.services-section .service-card:nth-child(even)
+.service-content .line {
+  background: #084c35;
+}
+
+/* DESCRIPTION */
+
+.services-section .service-content p {
+  color: #354c40;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.services-section .service-card:nth-child(even)
+.service-content p {
+  color: #284637;
+}
+
+/* SERVICE ICON */
+
+.services-section .service-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: #084c35;
+  color: #ffffff;
+  border: 1px solid #084c35;
+  border-radius: 8px;
+  font-size: 18px;
+  box-shadow: 0 4px 10px rgba(8, 76, 53, 0.15);
+  transition: all 0.3s ease;
+}
+
+.services-section .service-card:nth-child(even)
+.service-icon {
+  background: #f36b21;
+  color: #063725;
+  border-color: #f36b21;
+}
+
+/* HOVER EFFECT */
+
+.services-section .service-card:hover {
+  background: linear-gradient(
+    110deg,
+    #ffd4ae,
+    #ffbc85
+  );
+  border-color: #f36b21;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(243, 107, 33, 0.12);
+}
+
+.services-section .service-card:nth-child(even):hover {
+  background: linear-gradient(
+    110deg,
+    #c3e5ce,
+    #a7d5b8
+  );
+  border-color: #084c35;
+  box-shadow: 0 5px 15px rgba(8, 76, 53, 0.12);
+}
+
+.services-section .service-card:hover
+.service-content .line {
+  width: 75px;
+}
+
+.services-section .service-card:hover .service-icon {
+  background: #063725;
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.services-section .service-card:nth-child(even):hover
+.service-icon {
+  background: #d9510c;
+  color: #ffffff;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+  .services-section {
+    gap: 10px;
+  }
+
+  .services-section .service-card {
+    padding: 15px;
+    gap: 13px;
+  }
+
+  .services-section .service-content h4 {
+    font-size: 18px;
+  }
+
+  .services-section .service-content p {
+    font-size: 13px;
+  }
+
+  .services-section .service-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 767px) {
+  .services-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px 0;
+  }
+
+  .services-section .service-card {
+    width: 100%;
+    padding: 13px 11px;
+    gap: 10px;
+    border-radius: 6px;
+    border-left-width: 4px;
+  }
+
+  .services-section .service-content h4 {
+    font-size: 17px;
+    margin-bottom: 7px;
+  }
+
+  .services-section .service-content p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .services-section .service-content .line {
+    width: 35px;
+    margin-bottom: 8px;
+  }
+
+  .services-section .service-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+    border-radius: 6px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .services-section .service-card,
+  .services-section .service-icon,
+  .services-section .service-content .line {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   PUNE TAXI SERVICES - KEYWORD GRID
+===================================== */
+
+.keyword-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  background: linear-gradient(
+    135deg,
+    #e2f0e5,
+    #ffead6
+  );
+  border: 1px solid #c5ddcb;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* KEYWORD ITEM */
+
+.keyword-grid .keyword-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 12px;
+  background: linear-gradient(
+    110deg,
+    #ffdbba,
+    #ffebd5
+  );
+  color: #084c35;
+  border: 1px solid #efc19d;
+  border-left: 4px solid #f36b21;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+/* ALTERNATIVE GREEN KEYWORDS */
+
+.keyword-grid .keyword-item:nth-child(even) {
+  background: linear-gradient(
+    110deg,
+    #c4e4cf,
+    #dcefdc
+  );
+  color: #063725;
+  border-color: #afd3bb;
+  border-left: 4px solid #084c35;
+}
+
+/* KEYWORD BULLET */
+
+.keyword-grid .keyword-bullet {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+  background: #084c35;
+  color: #ffffff;
+  border-radius: 5px;
+  font-size: 0;
+  transition: all 0.25s ease;
+}
+
+/* REPLACE DASH WITH CHECK MARK */
+
+.keyword-grid .keyword-bullet::before {
+  content: "\2713";
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* ORANGE BULLET */
+
+.keyword-grid .keyword-item:nth-child(even)
+.keyword-bullet {
+  background: #f36b21;
+  color: #063725;
+}
+
+/* HOVER EFFECT */
+
+.keyword-grid .keyword-item:hover {
+  background: linear-gradient(
+    110deg,
+    #ffd0a8,
+    #ffdfbf
+  );
+  border-color: #f36b21;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(243, 107, 33, 0.15);
+}
+
+.keyword-grid .keyword-item:nth-child(even):hover {
+  background: linear-gradient(
+    110deg,
+    #b4dcc1,
+    #cce7d4
+  );
+  border-color: #084c35;
+  box-shadow: 0 4px 12px rgba(8, 76, 53, 0.12);
+}
+
+.keyword-grid .keyword-item:hover .keyword-bullet {
+  transform: scale(1.08);
+  background: #063725;
+  color: #ffffff;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+  .keyword-grid {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .keyword-grid .keyword-item {
+    padding: 9px 10px;
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .keyword-grid .keyword-bullet {
+    width: 23px;
+    height: 23px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 767px) {
+  .keyword-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 8px;
+    gap: 7px;
+    margin: 12px 0;
+    border-radius: 7px;
+  }
+
+  .keyword-grid .keyword-item {
+    min-height: 42px;
+    padding: 9px 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    border-radius: 5px;
+    border-left-width: 3px;
+  }
+
+  .keyword-grid .keyword-bullet {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+  }
+
+  .keyword-grid .keyword-bullet::before {
+    font-size: 13px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .keyword-grid .keyword-item,
+  .keyword-grid .keyword-bullet {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   WHY CHOOSE - PUNE TAXI SERVICES
+========================================= */
+
+.why-choose-section {
+  --why-orange: #f36b21;
+  --why-green: #084c35;
+  --why-dark-green: #063725;
+
+  position: relative;
+  width: 100%;
+  padding: 20px 15px;
+  margin: 20px 0;
+  background: linear-gradient(
+    135deg,
+    #e0eee3,
+    #fff0df
+  );
+  border: 1px solid #cbded0;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* SECTION TITLE */
+
+.why-choose-section .section-title {
+  position: relative;
+  color: #084c35 !important;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  padding-bottom: 16px;
+  margin: 0 0 22px;
+}
+
+.why-choose-section .section-title span {
+  color: #d9510c;
+}
+
+.why-choose-section .section-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #f36b21 50%,
+    #084c35 50%
+  );
+  border-radius: 10px;
+}
+
+/* =========================================
+   BENTO GRID
+========================================= */
+
+.why-choose-section .bento-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 14px;
+  width: 100%;
+}
+
+/* BENTO CARD */
+
+.why-choose-section .bento-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: 18px;
+  background: linear-gradient(
+    145deg,
+    #084c35,
+    #16704e
+  );
+  border: 1px solid #24795a;
+  border-radius: 4px 25px 4px 25px;
+  overflow: hidden;
+  isolation: isolate;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(8, 76, 53, 0.12);
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ALTERNATIVE ORANGE CARD */
+
+.why-choose-section .bento-card:nth-child(even) {
+  background: linear-gradient(
+    145deg,
+    #ffdab5,
+    #ffb77d
+  );
+  border-color: #efa66e;
+}
+
+/* DECORATIVE CORNER PATTERN */
+
+.why-choose-section .bento-card::before {
+  content: "";
+  position: absolute;
+  top: -45px;
+  right: -45px;
+  width: 155px;
+  height: 155px;
+  border: 22px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.why-choose-section .bento-card:nth-child(even)::before {
+  border-color: rgba(8, 76, 53, 0.07);
+}
+
+/* BOTTOM DECORATIVE LINE */
+
+.why-choose-section .bento-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 75px;
+  height: 5px;
+  background: #f36b21;
+  border-radius: 10px 0 0 0;
+  transition: width 0.3s ease;
+}
+
+.why-choose-section .bento-card:nth-child(even)::after {
+  background: #084c35;
+}
+
+/* =========================================
+   NUMBER BADGE
+========================================= */
+
+.why-choose-section .bento-number {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin: 0 0 15px;
+  background: #f36b21;
+  color: #063725;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1;
+  border-radius: 4px 15px 4px 15px;
+  box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.14);
+  transition: transform 0.3s ease;
+}
+
+.why-choose-section .bento-card:nth-child(even)
+.bento-number {
+  background: #084c35;
+  color: #ffffff;
+  box-shadow: 4px 4px 0 rgba(8, 76, 53, 0.14);
+}
+
+/* =========================================
+   CARD HEADING
+========================================= */
+
+.why-choose-section .bento-card h4 {
+  position: relative;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.5;
+  padding-bottom: 11px;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.why-choose-section .bento-card:nth-child(even) h4 {
+  color: #063725;
+}
+
+/* HEADING UNDERLINE */
+
+.why-choose-section .bento-card h4::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35px;
+  height: 3px;
+  background: #ffad80;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.why-choose-section .bento-card:nth-child(even)
+h4::after {
+  background: #084c35;
+}
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+.why-choose-section .bento-card p {
+  color: #e3f2e8;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.why-choose-section .bento-card:nth-child(even) p {
+  color: #30483a;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.why-choose-section .bento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(8, 76, 53, 0.2);
+}
+
+.why-choose-section .bento-card:nth-child(even):hover {
+  box-shadow: 0 8px 20px rgba(243, 107, 33, 0.2);
+}
+
+.why-choose-section .bento-card:hover .bento-number {
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.why-choose-section .bento-card:hover h4::after {
+  width: 65px;
+}
+
+.why-choose-section .bento-card:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .why-choose-section {
+    padding: 16px 12px;
+  }
+
+  .why-choose-section .bento-grid {
+    gap: 12px;
+  }
+
+  .why-choose-section .bento-card {
+    padding: 15px;
+  }
+
+  .why-choose-section .bento-number {
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+  }
+
+  .why-choose-section .bento-card h4 {
+    font-size: 17px;
+  }
+
+  .why-choose-section .bento-card p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .why-choose-section {
+    padding: 14px 10px;
+    margin: 15px 0;
+    border-radius: 8px;
+  }
+
+  .why-choose-section .section-title {
+    font-size: 23px;
+    margin-bottom: 16px;
+    padding-bottom: 13px;
+  }
+
+  .why-choose-section .bento-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 10px;
+  }
+
+  .why-choose-section .bento-card {
+    padding: 15px 13px;
+    border-radius: 4px 18px 4px 18px;
+  }
+
+  .why-choose-section .bento-number {
+    width: 42px;
+    height: 42px;
+    font-size: 19px;
+    margin-bottom: 12px;
+    border-radius: 4px 10px 4px 10px;
+  }
+
+  .why-choose-section .bento-card h4 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    padding-bottom: 9px;
+  }
+
+  .why-choose-section .bento-card p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .why-choose-section .bento-card::before {
+    width: 120px;
+    height: 120px;
+    border-width: 18px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .why-choose-section .bento-card,
+  .why-choose-section .bento-number,
+  .why-choose-section .bento-card::after,
+  .why-choose-section .bento-card h4::after {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PUNE TAXI SERVICES - FAQ SECTION
+========================================= */
+
+.twm-faq-section-1 {
+  --faq-orange: #f36b21;
+  --faq-green: #084c35;
+  --faq-dark-green: #063725;
+  --faq-light-orange: #ffead6;
+  --faq-light-green: #dceee2;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* FAQ MAIN WRAPPER */
+
+.twm-faq-section-1 .twm-faq-info-wrap {
+  position: relative;
+  padding: 18px 15px;
+  background: linear-gradient(
+    135deg,
+    #dceee2 0%,
+    #ffead6 100%
+  );
+  border: 1px solid #c7ddce;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* SECTION HEADING */
+
+.twm-faq-section-1 .section-head {
+  position: relative;
+  margin: 0 0 18px;
+  padding: 13px 16px;
+  background: linear-gradient(
+    110deg,
+    #063725,
+    #126346
+  );
+  border-left: 5px solid #f36b21;
+  border-radius: 7px;
+}
+
+.twm-faq-section-1 .twm-large-title {
+  color: #ffffff !important;
+  font-size: clamp(21px, 3vw, 28px);
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* FAQ ACCORDION WRAPPER */
+
+.twm-faq-section-1 .twm-faq-info {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.twm-faq-section-1 .accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  --bs-accordion-border-width: 0;
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-bg: transparent;
+}
+
+/* =========================================
+   FAQ ACCORDION ITEM
+========================================= */
+
+.twm-faq-section-1 .accordion-item {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #ffead6;
+  border: 1px solid #e9bd98;
+  border-radius: 8px !important;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(8, 76, 53, 0.05);
+  transition: border-color 0.3s ease;
+}
+
+/* ALTERNATIVE GREEN FAQ */
+
+.twm-faq-section-1 .accordion-item:nth-child(even) {
+  background: #dceee2;
+  border-color: #b5d6c0;
+}
+
+/* ACCORDION HEADER */
+
+.twm-faq-section-1 .accordion-header {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+/* =========================================
+   FAQ QUESTION BUTTON
+========================================= */
+
+.twm-faq-section-1 .accordion-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 55px;
+  padding: 13px 15px;
+  background: linear-gradient(
+    110deg,
+    #ffdbba,
+    #ffe8d0
+  );
+  color: #084c35;
+  border: none;
+  border-left: 4px solid #f36b21;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+  transition: background 0.3s ease,
+    color 0.3s ease;
+}
+
+/* ALTERNATIVE GREEN QUESTION */
+
+.twm-faq-section-1
+.accordion-item:nth-child(even)
+.accordion-button {
+  background: linear-gradient(
+    110deg,
+    #c5e4cf,
+    #dceee2
+  );
+  border-left-color: #084c35;
+}
+
+/* QUESTION MARK ICON */
+
+.twm-faq-section-1 .accordion-button::before {
+  content: "?";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  background: #084c35;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* =========================================
+   PLUS AND MINUS ICON
+========================================= */
+
+.twm-faq-section-1 .accordion-button::after {
+  content: "+";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 29px;
+  height: 29px;
+  margin-left: auto;
+  background: #f36b21 !important;
+  background-image: none !important;
+  color: #063725;
+  border-radius: 50%;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1;
+  transform: none !important;
+  transition: background 0.3s ease;
+}
+
+/* =========================================
+   ACTIVE / OPEN FAQ
+========================================= */
+
+.twm-faq-section-1 .accordion-button:not(.collapsed),
+.twm-faq-section-1
+.accordion-item:nth-child(even)
+.accordion-button:not(.collapsed) {
+  background: linear-gradient(
+    110deg,
+    #063725,
+    #126346
+  );
+  color: #ffffff !important;
+  border-left-color: #f36b21;
+}
+
+.twm-faq-section-1
+.accordion-button:not(.collapsed)::before {
+  background: #f36b21;
+  color: #063725;
+}
+
+.twm-faq-section-1
+.accordion-button:not(.collapsed)::after {
+  content: "\2212";
+  background: #f36b21 !important;
+  color: #063725;
+}
+
+/* =========================================
+   FAQ ANSWER BODY
+========================================= */
+
+.twm-faq-section-1 .accordion-body {
+  position: relative;
+  padding: 16px 18px 16px 20px;
+  background: linear-gradient(
+    135deg,
+    #e0f0e5,
+    #f0f6e5
+  );
+  color: #354c40;
+  border-left: 4px solid #084c35;
+  border-top: 1px solid #bdd9c6;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.twm-faq-section-1 .accordion-body p {
+  color: #354c40;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 8px;
+}
+
+.twm-faq-section-1 .accordion-body p:last-child {
+  margin-bottom: 0;
+}
+
+.twm-faq-section-1 .accordion-body strong {
+  color: #084c35;
+  font-weight: 800;
+}
+
+.twm-faq-section-1 .accordion-body a {
+  color: #b9470b;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* FAQ ANSWER LIST */
+
+.twm-faq-section-1 .accordion-body ul,
+.twm-faq-section-1 .accordion-body ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.twm-faq-section-1 .accordion-body li {
+  margin-bottom: 5px;
+  color: #354c40;
+}
+
+.twm-faq-section-1 .accordion-body li::marker {
+  color: #d9510c;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.twm-faq-section-1 .accordion-item:hover {
+  border-color: #f36b21;
+}
+
+.twm-faq-section-1 .accordion-button.collapsed:hover {
+  background: linear-gradient(
+    110deg,
+    #ffd0a8,
+    #ffdfbf
+  );
+  color: #063725;
+}
+
+.twm-faq-section-1
+.accordion-item:nth-child(even)
+.accordion-button.collapsed:hover {
+  background: linear-gradient(
+    110deg,
+    #b5dcc3,
+    #cce7d4
+  );
+}
+
+.twm-faq-section-1 .accordion-button:focus-visible {
+  outline: 2px solid #d9510c;
+  outline-offset: -3px;
+  box-shadow: none;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .twm-faq-section-1 .twm-faq-info-wrap {
+    padding: 14px 12px;
+  }
+
+  .twm-faq-section-1 .twm-large-title {
+    font-size: 23px;
+  }
+
+  .twm-faq-section-1 .accordion-button {
+    padding: 12px;
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .twm-faq-section-1 .accordion-body {
+    padding: 14px;
+    font-size: 13px;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .twm-faq-section-1 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }
+
+  .twm-faq-section-1 .twm-faq-info-wrap {
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .twm-faq-section-1 .section-head {
+    padding: 11px 12px;
+    margin-bottom: 12px;
+    border-left-width: 4px;
+  }
+
+  .twm-faq-section-1 .twm-large-title {
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  .twm-faq-section-1 .accordion {
+    gap: 8px;
+  }
+
+  .twm-faq-section-1 .accordion-item {
+    border-radius: 6px !important;
+  }
+
+  .twm-faq-section-1 .accordion-button {
+    min-height: 48px;
+    padding: 11px 9px;
+    font-size: 13px;
+    line-height: 1.6;
+    gap: 8px;
+    border-left-width: 3px;
+  }
+
+  .twm-faq-section-1 .accordion-button::before {
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+    border-radius: 4px;
+  }
+
+  .twm-faq-section-1 .accordion-button::after {
+    width: 23px;
+    height: 23px;
+    font-size: 19px;
+  }
+
+  .twm-faq-section-1 .accordion-body {
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.75;
+    border-left-width: 3px;
+  }
+
+  .twm-faq-section-1 .accordion-body p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .twm-faq-section-1 .accordion-item,
+  .twm-faq-section-1 .accordion-button,
+  .twm-faq-section-1 .accordion-button::after {
+    transition: none;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PUNE TAXI SERVICES - ROUTE LIST
+========================================= */
+
+.routeList {
+  --route-orange: #f36b21;
+  --route-green: #084c35;
+  --route-dark-green: #063725;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(
+    145deg,
+    #dceee2,
+    #ffe6ce
+  );
+  border: 1px solid #c5ddcb;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   ROUTE ITEM
+========================================= */
+
+.routeList .routeItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+  margin: 0;
+  background: linear-gradient(
+    110deg,
+    #ffdbba,
+    #ffead5
+  );
+  border: 1px solid #efbd96;
+  border-right: 4px solid #f36b21;
+  border-radius: 7px;
+  text-decoration: none !important;
+  box-sizing: border-box;
+  overflow: hidden;
+  isolation: isolate;
+  transition: all 0.3s ease;
+}
+
+/* ALTERNATIVE GREEN ROUTE */
+
+.routeList .routeItem:nth-child(even) {
+  background: linear-gradient(
+    110deg,
+    #c5e4cf,
+    #e0efdb
+  );
+  border-color: #afd3bb;
+  border-right: 4px solid #084c35;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.routeList .routeItem::before {
+  content: "";
+  position: absolute;
+  top: -35px;
+  right: -30px;
+  width: 100px;
+  height: 100px;
+  border: 15px solid rgba(243, 107, 33, 0.08);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.routeList .routeItem:nth-child(even)::before {
+  border-color: rgba(8, 76, 53, 0.07);
+}
+
+/* =========================================
+   ROUTE THUMBNAIL
+========================================= */
+
+.routeList .routeThumb {
+  position: relative;
+  flex-shrink: 0;
+  width: 85px;
+  height: 72px;
+  padding: 0;
+  background: #c5e4cf;
+  border: 2px solid rgba(8, 76, 53, 0.15);
+  border-radius: 6px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.routeList .routeThumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 4px;
+  transition: transform 0.4s ease;
+}
+
+/* =========================================
+   ROUTE CONTENT
+========================================= */
+
+.routeList .routeMeta {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.routeList .routeTitle {
+  color: #084c35;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0 0 8px;
+  padding: 0;
+  overflow-wrap: anywhere;
+  transition: color 0.25s ease;
+}
+
+/* ROUTE UNDERLINE */
+
+.routeList .routeUnderline {
+  display: block;
+  width: 35px;
+  height: 3px;
+  margin: 0;
+  background: linear-gradient(
+    90deg,
+    #f36b21 65%,
+    #084c35 65%
+  );
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.routeList .routeItem:nth-child(even)
+.routeUnderline {
+  background: linear-gradient(
+    90deg,
+    #084c35 65%,
+    #f36b21 65%
+  );
+}
+
+/* =========================================
+   ROUTE ARROW
+========================================= */
+
+.routeList .routeArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 36px;
+  background: #084c35;
+  color: #ffffff;
+  border-radius: 5px 12px 5px 12px;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+
+.routeList .routeItem:nth-child(even)
+.routeArrow {
+  background: #f36b21;
+  color: #063725;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.routeList .routeItem:hover {
+  background: linear-gradient(
+    110deg,
+    #ffd0a8,
+    #ffdfbf
+  );
+  border-color: #f36b21;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(243, 107, 33, 0.15);
+}
+
+.routeList .routeItem:nth-child(even):hover {
+  background: linear-gradient(
+    110deg,
+    #b4dcc1,
+    #cce7d4
+  );
+  border-color: #084c35;
+  box-shadow: 0 5px 12px rgba(8, 76, 53, 0.15);
+}
+
+.routeList .routeItem:hover .routeThumb img {
+  transform: scale(1.1);
+}
+
+.routeList .routeItem:hover .routeTitle {
+  color: #b9470b;
+}
+
+.routeList .routeItem:hover .routeUnderline {
+  width: 60px;
+}
+
+.routeList .routeItem:hover .routeArrow {
+  background: #063725;
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+.routeList .routeItem:nth-child(even):hover
+.routeArrow {
+  background: #b9470b;
+  color: #ffffff;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.routeList .routeItem:focus-visible {
+  outline: 2px solid #084c35;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .routeList {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .routeList .routeItem {
+    gap: 10px;
+    padding: 7px;
+  }
+
+  .routeList .routeThumb {
+    width: 78px;
+    height: 65px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 14px;
+  }
+
+  .routeList .routeArrow {
+    width: 27px;
+    height: 32px;
+    font-size: 23px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .routeList {
+    padding: 7px;
+    gap: 8px;
+    border-radius: 7px;
+  }
+
+  .routeList .routeItem {
+    padding: 7px;
+    gap: 10px;
+    border-radius: 6px;
+    border-right-width: 3px;
+  }
+
+  .routeList .routeThumb {
+    width: 75px;
+    height: 65px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+  }
+
+  .routeList .routeUnderline {
+    width: 30px;
+    height: 2px;
+  }
+
+  .routeList .routeArrow {
+    width: 25px;
+    height: 30px;
+    font-size: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+  .routeList .routeThumb {
+    width: 60px;
+    height: 58px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 13px;
+  }
+
+  .routeList .routeItem {
+    gap: 8px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .routeList .routeItem,
+  .routeList .routeThumb img,
+  .routeList .routeArrow,
+  .routeList .routeUnderline {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PUNE TAXI SERVICES - CONTACT INFORMATION
+========================================= */
+
+.pc-contact {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  background: linear-gradient(135deg, #dceee2, #ffead6);
+  border: 1px solid #c5ddcb;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* CONTACT TITLE */
+
+.pc-contact .pc-title {
+  padding: 12px 15px;
+  margin: 0 0 12px;
+  background: linear-gradient(110deg, #063725, #126346);
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.5;
+  border-left: 5px solid #f36b21;
+  border-radius: 6px;
+}
+
+/* ONE CARD PER ROW */
+
+.pc-contact .pc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+/* CONTACT TILE */
+
+.pc-contact .pc-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  margin: 0;
+  background: linear-gradient(120deg, #ffdbba, #ffe8d0);
+  border: 1px solid #efbb91;
+  border-left: 4px solid #f36b21;
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+  isolation: isolate;
+  transition: box-shadow 0.3s ease;
+}
+
+/* PHONE CARD */
+
+.pc-contact .pc-tile:nth-child(1) {
+  background: linear-gradient(120deg, #ffdbba, #ffcb9f);
+  border-color: #efbb91;
+  border-left: 4px solid #f36b21;
+}
+
+/* EMAIL CARD */
+
+.pc-contact .pc-tile:nth-child(2) {
+  background: linear-gradient(120deg, #c5e4cf, #e0efdb);
+  border-color: #afd3bb;
+  border-left: 4px solid #084c35;
+}
+
+/* ADDRESS CARD */
+
+.pc-contact .pc-tile:nth-child(3) {
+  background: linear-gradient(120deg, #084c35, #16704e);
+  border-color: #126346;
+  border-left: 4px solid #f36b21;
+}
+
+/* DECORATIVE CORNER */
+
+.pc-contact .pc-tile::before {
+  content: "";
+  position: absolute;
+  top: -45px;
+  right: -45px;
+  width: 140px;
+  height: 140px;
+  border: 20px solid rgba(8, 76, 53, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.pc-contact .pc-tile:nth-child(3)::before {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* TILE HEADING */
+
+.pc-contact .pc-tile-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 0 10px;
+  margin: 0 0 10px;
+  color: #084c35;
+  font-size: 17px;
+  font-weight: 800;
+  border-bottom: 1px dashed rgba(8, 76, 53, 0.25);
+}
+
+/* CONTACT ICON */
+
+.pc-contact .pc-tile-head i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  background: #084c35;
+  color: #ffffff;
+  font-size: 16px;
+  border-radius: 6px 12px 6px 12px;
+}
+
+.pc-contact .pc-tile:nth-child(2) .pc-tile-head i,
+.pc-contact .pc-tile:nth-child(3) .pc-tile-head i {
+  background: #f36b21;
+  color: #063725;
+}
+
+.pc-contact .pc-tile:nth-child(3) .pc-tile-head {
+  color: #ffffff;
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+/* PHONE NUMBER */
+
+.pc-contact .pc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+
+.pc-contact .pc-call {
+  display: block;
+  color: #063725;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.pc-contact .pc-call:hover {
+  color: #b9470b;
+}
+
+/* EMAIL ADDRESS */
+
+.pc-contact .pc-email {
+  display: block;
+  width: 100%;
+  color: #084c35;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.8;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.pc-contact .pc-email:hover {
+  color: #b9470b;
+  text-decoration: underline;
+}
+
+/* OFFICE ADDRESS */
+
+.pc-contact .pc-address {
+  color: #e0f1e7;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.9;
+  margin: 0;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+
+.pc-contact .pc-address strong {
+  display: inline-block;
+  color: #ffbc91;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+/* WHATSAPP AND CALL BUTTONS */
+
+.pc-contact .pc-cta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  margin-top: 3px;
+}
+
+.pc-contact .pc-whats,
+.pc-contact .pc-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 10px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none !important;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* WHATSAPP BUTTON */
+
+.pc-contact .pc-whats {
+  background: #084c35;
+  color: #ffffff;
+  border: 1px solid #084c35;
+}
+
+.pc-contact .pc-whats i {
+  font-size: 17px;
+}
+
+.pc-contact .pc-whats:hover {
+  background: #063725;
+  color: #ffffff;
+}
+
+/* CALL NOW BUTTON */
+
+.pc-contact .pc-primary {
+  background: #f36b21;
+  color: #063725;
+  border: 1px solid #f36b21;
+}
+
+.pc-contact .pc-primary:hover {
+  background: #b9470b;
+  color: #ffffff;
+  border-color: #b9470b;
+}
+
+/* HOVER EFFECT */
+
+.pc-contact .pc-tile:hover {
+  box-shadow: 0 5px 15px rgba(8, 76, 53, 0.12);
+}
+
+.pc-contact a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .pc-contact {
+    padding: 8px;
+    margin: 12px 0;
+    border-radius: 8px;
+  }
+
+  .pc-contact .pc-title {
+    font-size: 19px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+  }
+
+  .pc-contact .pc-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .pc-contact .pc-tile {
+    padding: 12px;
+    border-radius: 6px;
+  }
+
+  .pc-contact .pc-tile-head {
+    font-size: 16px;
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+
+  .pc-contact .pc-tile-head i {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .pc-contact .pc-call {
+    font-size: 21px;
+  }
+
+  .pc-contact .pc-email {
+    font-size: 14px;
+  }
+
+  .pc-contact .pc-address {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pc-contact .pc-address strong {
+    font-size: 16px;
+  }
+
+  .pc-contact .pc-whats,
+  .pc-contact .pc-primary {
+    min-height: 40px;
+    font-size: 13px;
+    padding: 9px 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-contact *,
+  .pc-contact *::before {
+    transition: none;
+  }
+}
+
+
+
+
+.darkcolorr{
+  color: #126346 !important;
+}
+
+
+
+
+.nav-link {
+    color: #f36821!important;
+}
+
+@media (max-width: 768px) {
+    .navbar-nav .nav-item {
+        border-bottom: 1px solid #fd9526;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.download-app-one__google-and-app-store .taxi-white-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 28px;
+  background: #ffffff !important;
+  color: #1261a0 !important;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.download-app-one__google-and-app-store .taxi-white-btn span {
+  color: #1261a0 !important;
+}
+
+/* Hover - Still White */
+.download-app-one__google-and-app-store .taxi-white-btn:hover {
+  background: #ffffff !important;
+  color: #1261a0 !important;
+  border-color: #ffffff;
+}
+
+.download-app-one__google-and-app-store .taxi-white-btn:hover span {
+  color: #1261a0 !important;
+}
+
+
+
+/* =================================
+   PUNE TAXI SERVICE - FLEET SECTION
+================================= */
+
+.pune-fleet {
+  background: #f7faf7;
+  padding: 10px 0;
+}
+
+.pune-fleet .section-title__tagline {
+  color: #188344;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.pune-fleet .fleet-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #f47721;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.pune-fleet .section-title__title {
+  color: #173d2b;
+  font-weight: 800;
+}
+
+.fleet-section-description {
+  max-width: 650px;
+  margin: 18px auto 0;
+  color: #68776d;
+  line-height: 1.8;
+}
+
+/* Vehicle Card */
+
+.pune-fleet-card {
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #e5eee7;
+  box-shadow: 0 8px 30px rgba(23, 61, 43, 0.06);
+  transition: all 0.35s ease;
+  height: 100%;
+}
+
+.pune-fleet-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(23, 61, 43, 0.13);
+  border-color: #188344;
+}
+
+/* Vehicle Image */
+
+.pune-fleet-card .listing-two__img-box {
+  position: relative;
+  overflow: hidden;
+  background: #f0f5f0;
+}
+
+.pune-fleet-card .listing-two__img img {
+  width: 100%;
+  height: 235px;
+  object-fit: contain;
+  padding: 15px;
+  transition: transform 0.5s ease;
+}
+
+.pune-fleet-card:hover .listing-two__img img {
+  transform: scale(1.06);
+}
+
+/* Category Badge */
+
+.fleet-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #188344;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 30px;
+}
+
+/* Card Content */
+
+.pune-fleet-card .listing-two__content {
+  padding: 24px;
+}
+
+.pune-fleet-card .listing-two__sub-title {
+  color: #f47721;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.pune-fleet-card .listing-two__title {
+  color: #173d2b;
+  font-size: 23px;
+  font-weight: 750;
+  margin-bottom: 20px;
+}
+
+/* Features */
+
+.fleet-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fleet-feature {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #53645a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fleet-feature span:first-child {
+  color: #188344;
+  font-size: 16px;
+}
+
+.fleet-divider {
+  height: 1px;
+  background: #e8eee9;
+  margin: 22px 0;
+}
+
+/* Price and Booking */
+
+.pune-fleet-card .listing-two__price-box span {
+  color: #758178;
+  font-size: 12px;
+}
+
+.pune-fleet-card .listing-two__price-box p {
+  color: #188344;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 5px 0 0;
+}
+
+.pune-fleet-card .listing-two__price-and-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.fleet-book-btn {
+  background: #f47721;
+  border: 1px solid #f47721;
+  border-radius: 6px;
+  padding: 12px 18px;
+  color: #ffffff;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.fleet-book-btn:hover {
+  background: #188344;
+  border-color: #188344;
+  color: #ffffff;
+}
+
+/* Bottom CTA */
+
+.fleet-bottom-cta {
+  margin-top: 35px;
+}
+
+.fleet-bottom-cta p {
+  color: #53645a;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.fleet-contact-btn {
+  background: #188344;
+  border: 1px solid #188344;
+  border-radius: 6px;
+  color: #ffffff;
+  padding: 15px 28px;
+}
+
+.fleet-contact-btn:hover {
+  background: #f47721;
+  border-color: #f47721;
+  color: #ffffff;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .pune-fleet {
+    padding: 65px 0;
+  }
+
+  .pune-fleet-card .listing-two__img img {
+    height: 210px;
+  }
+
+  .pune-fleet-card .listing-two__content {
+    padding: 20px;
+  }
+
+  .pune-fleet-card .listing-two__title {
+    font-size: 21px;
+  }
+
+  .fleet-section-description {
+    padding: 0 10px;
   }
 }
