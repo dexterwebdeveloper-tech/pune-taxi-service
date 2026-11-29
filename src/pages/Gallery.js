@@ -10,72 +10,72 @@ import "./Gallery.css";
 
 
 const galleryImages = [
-  {
-    id: 1,
-    image: "/images/fleet/Aura-Hyundai.jpg",
-    title: "Hyundai Aura",
-    category: "Sedan",
-  },
-  {
-    id: 2,
-    image: "/images/fleet/Innova.jpg",
-    title: "Toyota Innova",
-    category: "SUV",
-  },
-  {
-    id: 3,
-    image: "/images/fleet/Innova-Crysta.jpg",
-    title: "Toyota Innova Crysta",
-    category: "Premium SUV",
-  },
-  {
-    id: 4,
-    image: "/images/fleet/Kia-Carens.jpg",
-    title: "Kia Carens",
-    category: "Family Travel",
-  },
-  {
-    id: 5,
-    image: "/images/fleet/Maruti-Ertiga.jpg",
-    title: "Maruti Ertiga",
-    category: "MPV",
-  },
-  {
-    id: 6,
-    image: "/images/fleet/Maruti-Suzuki-Ciaz.jpg",
-    title: "Maruti Suzuki Ciaz",
-    category: "Sedan",
-  },
-  {
-    id: 7,
-    image: "/images/fleet/Mini-Bus.jpg",
-    title: "Mini Bus",
-    category: "Group Travel",
-  },
-  {
-    id: 8,
-    image: "/images/fleet/Swift-Dzire.jpg",
-    title: "Maruti Swift Dzire",
-    category: "Sedan",
-  },
-  {
-    id: 9,
-    image: "/images/fleet/Tempo-Traveller.jpg",
-    title: "Tempo Traveller",
-    category: "Group Travel",
-  },
-  {
-    id: 10,
-    image: "/images/fleet/Toyota-Rumion.jpg",
-    title: "Toyota Rumion",
-    category: "Family Travel",
-  },
-  {
-    id: 11,
-    image: "/images/fleet/Urbania-Bus.jpg",
-    title: "Force Urbania",
-    category: "Luxury Group Travel",
-  },
+  // {
+  //   id: 1,
+  //   image: "/images/fleet/Aura-Hyundai.jpg",
+  //   title: "Hyundai Aura",
+  //   category: "Sedan",
+  // },
+  // {
+  //   id: 2,
+  //   image: "/images/fleet/Innova.jpg",
+  //   title: "Toyota Innova",
+  //   category: "SUV",
+  // },
+  // {
+  //   id: 3,
+  //   image: "/images/fleet/Innova-Crysta.jpg",
+  //   title: "Toyota Innova Crysta",
+  //   category: "Premium SUV",
+  // },
+  // {
+  //   id: 4,
+  //   image: "/images/fleet/Kia-Carens.jpg",
+  //   title: "Kia Carens",
+  //   category: "Family Travel",
+  // },
+  // {
+  //   id: 5,
+  //   image: "/images/fleet/Maruti-Ertiga.jpg",
+  //   title: "Maruti Ertiga",
+  //   category: "MPV",
+  // },
+  // {
+  //   id: 6,
+  //   image: "/images/fleet/Maruti-Suzuki-Ciaz.jpg",
+  //   title: "Maruti Suzuki Ciaz",
+  //   category: "Sedan",
+  // },
+  // {
+  //   id: 7,
+  //   image: "/images/fleet/Mini-Bus.jpg",
+  //   title: "Mini Bus",
+  //   category: "Group Travel",
+  // },
+  // {
+  //   id: 8,
+  //   image: "/images/fleet/Swift-Dzire.jpg",
+  //   title: "Maruti Swift Dzire",
+  //   category: "Sedan",
+  // },
+  // {
+  //   id: 9,
+  //   image: "/images/fleet/Tempo-Traveller.jpg",
+  //   title: "Tempo Traveller",
+  //   category: "Group Travel",
+  // },
+  // {
+  //   id: 10,
+  //   image: "/images/fleet/Toyota-Rumion.jpg",
+  //   title: "Toyota Rumion",
+  //   category: "Family Travel",
+  // },
+  // {
+  //   id: 11,
+  //   image: "/images/fleet/Urbania-Bus.jpg",
+  //   title: "Force Urbania",
+  //   category: "Luxury Group Travel",
+  // },
   {
     id: 1,
     image: "/images/gallery/1.jpeg",
@@ -84,14 +84,14 @@ const galleryImages = [
     id: 2,
     image: "/images/gallery/2.jpeg",
   },
-  // {
-  //   id: 3,
-  //   image: "/images/gallery/3.jpeg",
-  // },
-  // {
-  //   id: 4,
-  //   image: "/images/gallery/4.jpeg",
-  // },
+  {
+    id: 3,
+    image: "/images/gallery/3.jpeg",
+  },
+  {
+    id: 4,
+    image: "/images/gallery/4.jpeg",
+  },
   {
     id: 5,
     image: "/images/gallery/5.jpeg",

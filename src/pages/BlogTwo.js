@@ -5,33 +5,33 @@ const BlogTwo = () => {
   const blogs = [
     {
       id: 1,
-      image: "/images/keyword/7.jpg",
+      image: "/images/gallery/12.jpeg",
       userImage: "/blog-two-user-1-1.jpg",
       author: "Pune Taxi Service",
       category: "Outstation Taxi",
       date: "15",
       month: "Nov",
-      title: "Pune to Mahabaleshwar Sedan Cab",
+      title: "Pune to Mahabaleshwar Cab",
       description:
         "Planning a memorable trip to Mahabaleshwar? Book a comfortable sedan cab from Pune and enjoy a relaxing journey through beautiful mountain roads. Perfect for family holidays, weekend getaways, and sightseeing trips.",
       url: "/pune-to-mahabaleshwar-sedan-cab",
     },
     {
       id: 2,
-      image: "/images/keyword/9.jpg",
+      image: "/images/gallery/13.jpeg",
       userImage: "blog-two-user-1-2.jpg",
       author: "Pune Taxi Service",
       category: "Pilgrimage Travel",
       date: "18",
       month: "Nov",
-      title: "Pune to Shirdi Sedan Cabs",
+      title: "Pune to Shirdi Cabs",
       description:
         "Planning a spiritual visit to Shirdi? Travel from Pune in a comfortable sedan with convenient pickup and drop services. Enjoy a peaceful journey with professional drivers and a comfortable ride for your family.",
       url: "/pune-to-shirdi-sedan-cabs",
     },
     {
       id: 3,
-      image: "/images/keyword/22.jpg",
+      image: "/images/gallery/9.jpeg",
       userImage: "blog-two-user-1-3.jpg",
       author: "Pune Taxi Service",
       category: "Premium Car Rental",
@@ -110,13 +110,13 @@ const BlogTwo = () => {
                   {/* Author */}
                   <div className="pune-blog-author">
 
-                    <div className="pune-blog-author-img">
+                    {/* <div className="pune-blog-author-img">
                       <img
                         src={`/images/blog/${blog.userImage}`}
                         alt={blog.author}
                         loading="lazy"
                       />
-                    </div>
+                    </div> */}
 
                     <div>
                       <h5>{blog.author}</h5>
