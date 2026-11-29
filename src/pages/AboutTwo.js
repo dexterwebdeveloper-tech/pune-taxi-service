@@ -93,7 +93,7 @@ const AboutTwo = () => {
            
              <div className="about-two__img">
                   <img
-                    src="/images/gallery/8.jpeg"
+                    src="/images/gallery/19.jpeg"
                     alt="Pune Taxi Service"
                   />
                 </div>

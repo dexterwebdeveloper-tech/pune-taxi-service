@@ -108,6 +108,10 @@ const galleryImages = [
     id: 8,
     image: "/images/gallery/8.jpeg",
   },
+    {
+    id: 13,
+    image: "/images/gallery/21.jpeg",
+  },
   {
     id: 9,
     image: "/images/gallery/9.jpeg",
@@ -127,6 +131,10 @@ const galleryImages = [
   {
     id: 13,
     image: "/images/gallery/13.jpeg",
+  },
+   {
+    id: 13,
+    image: "/images/gallery/20.jpeg",
   },
   {
     id: 14,
@@ -148,7 +156,10 @@ const galleryImages = [
     id: 18,
     image: "/images/gallery/18.jpeg",
   },
-
+ {
+    id: 18,
+    image: "/images/gallery/22.jpeg",
+  },
 ];
 
 
